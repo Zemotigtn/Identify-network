@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <input type="number" name="" id="num" placeholder="Entrer un nombre">
+        <button id="click">Click</button>
+        <div id="div"></div>
+    <script lang="Javascript">   
+        var bouton=document.getElementById("click");
+        var mtn=[42,46,50,51,52,53,54,56,57,59,61,62,66,67,69,90,91,96,97];
+        var moov=[45,55,58,60,63,64,65,68,94,95,98,99];
+        var celtis=[20,21,22,23,24,28,29,40,41,43,44,47,48,49,92,93];
+        num.addEventListener("input",()=>{
+            var num=(document.getElementById("num").value);
+            var reguex=/^\d{8}$/;
+            if(reguex.test(num)){
+                document.getElementById("num").style.backgroundColor="green"
+            }
+            else{
+                document.getElementById("num").style.backgroundColor="red"
+            }        
+        })
+        bouton.addEventListener("click",()=>{
+            var num=(document.getElementById("num").value);
+            var numstring=parseInt(num.substring(0,2))
+            // console.log(numstring);
+            if(mtn.includes(numstring)){
+                document.getElementById("div").innerHTML="<center>MTN</center>";
+            }
+            if(moov.includes(numstring)){
+                document.getElementById("div").innerHTML="<center>M00V</center>";
+            }
+            if(celtis.includes(numstring)){
+                document.getElementById("div").innerHTML="<center>CELTIS</center>";
+            }
+        })
+        // var bouton=document.getElementById("bouton");
+        // function controler(){
+        //     var input=document.getElementById("num").value;
+        //     i=0;
+        //     if(input==mtn[i]){
+        //         alert("MTN");
+        //     }
+        //     if(input==moov[i]){
+        //         alert("MOOV");
+        //     }
+        //     if(input==celtis[i]){
+        //         alert("Celtis");
+        //     }
+        // }
+    </script>
+</body>
+</html>
